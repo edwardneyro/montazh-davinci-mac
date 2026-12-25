@@ -1,0 +1,19 @@
+# Медиа, проекты и личное не публикуем
+*.mp4
+*.mov
+*.mxf
+*.wav
+*.mp3
+*.drp
+*.dra
+*.drt
+*.cube
+*.jpg
+*.png
+/_временное/
+
+.venv/
+__pycache__/
+.env
+.claude/settings.local.json
+.DS_Store
